@@ -1,0 +1,233 @@
+@import "tailwindcss";
+
+:root {
+  /* --- Brand: Forest (Primary Dark) --- */
+  --color-forest-deep: #111E11;
+  --color-forest: #1A2B1A;
+  --color-forest-light: #243524;
+  --color-forest-muted: #2E4230;
+
+  /* --- Brand: Amber (Accent) --- */
+  --color-amber: #E2762A;
+  --color-amber-hover: #C9631D;
+  --color-amber-active: #B35618;
+  --color-amber-glow: rgba(226, 118, 42, 0.15);
+  --color-amber-subtle: rgba(226, 118, 42, 0.08);
+
+  /* --- Neutrals: Warm Light --- */
+  --color-cream: #FAF7F2;
+  --color-warm-white: #FFFDF9;
+  --color-ivory: #F0EBE3;
+  --color-ivory-dark: #E4DDD3;
+
+  /* --- Neutrals: Warm Dark --- */
+  --color-stone-300: #C4BDB4;
+  --color-stone-400: #A39E95;
+  --color-stone-500: #8A8479;
+  --color-stone-600: #6B6560;
+  --color-charcoal: #2C2926;
+  --color-ink: #1A1816;
+
+  /* --- Semantic: Text on Dark --- */
+  --color-on-dark: #FFFFFF;
+  --color-on-dark-secondary: rgba(255, 255, 255, 0.80);
+  --color-on-dark-tertiary: rgba(255, 255, 255, 0.50);
+  --color-on-dark-border: rgba(255, 255, 255, 0.10);
+  --color-on-dark-border-hover: rgba(255, 255, 255, 0.20);
+
+  /* --- Semantic: Text on Light --- */
+  --color-on-light: #2C2926;
+  --color-on-light-secondary: #6B6560;
+  --color-on-light-tertiary: #A39E95;
+  --color-on-light-border: #F0EBE3;
+
+  /* --- Semantic: Surfaces --- */
+  --color-surface-dark: var(--color-forest);
+  --color-surface-darker: var(--color-forest-deep);
+  --color-surface-light: var(--color-cream);
+  --color-surface-card: var(--color-warm-white);
+  --color-surface-overlay: rgba(17, 30, 17, 0.85);
+
+  /* --- Semantic: Interactive --- */
+  --color-cta: var(--color-amber);
+  --color-cta-hover: var(--color-amber-hover);
+  --color-cta-active: var(--color-amber-active);
+  --color-focus-ring: rgba(226, 118, 42, 0.50);
+
+  /* --- Semantic: Status --- */
+  --color-success: #4A7C59;
+  --color-error: #C0392B;
+}
+
+@theme inline {
+  --color-forest-deep: var(--color-forest-deep);
+  --color-forest: var(--color-forest);
+  --color-forest-light: var(--color-forest-light);
+  --color-forest-muted: var(--color-forest-muted);
+
+  --color-amber: var(--color-amber);
+  --color-amber-hover: var(--color-amber-hover);
+  --color-amber-active: var(--color-amber-active);
+  --color-amber-glow: var(--color-amber-glow);
+  --color-amber-subtle: var(--color-amber-subtle);
+
+  --color-cream: var(--color-cream);
+  --color-warm-white: var(--color-warm-white);
+  --color-ivory: var(--color-ivory);
+  --color-ivory-dark: var(--color-ivory-dark);
+
+  --color-stone-300: var(--color-stone-300);
+  --color-stone-400: var(--color-stone-400);
+  --color-stone-500: var(--color-stone-500);
+  --color-stone-600: var(--color-stone-600);
+  --color-charcoal: var(--color-charcoal);
+  --color-ink: var(--color-ink);
+
+  --color-on-dark: var(--color-on-dark);
+  --color-on-dark-secondary: var(--color-on-dark-secondary);
+  --color-on-dark-tertiary: var(--color-on-dark-tertiary);
+  --color-on-dark-border: var(--color-on-dark-border);
+  --color-on-dark-border-hover: var(--color-on-dark-border-hover);
+
+  --color-on-light-border: var(--color-on-light-border);
+
+  --color-surface-overlay: var(--color-surface-overlay);
+
+  --color-cta: var(--color-cta);
+  --color-cta-hover: var(--color-cta-hover);
+  --color-cta-active: var(--color-cta-active);
+  --color-focus-ring: var(--color-focus-ring);
+
+  --color-success: var(--color-success);
+  --color-error: var(--color-error);
+
+  --font-display: var(--font-playfair);
+  --font-body: var(--font-dm-sans);
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-charcoal);
+  font-family: var(--font-body);
+}
+
+@keyframes splash-logo-in {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes splash-logo-glow {
+  0%, 100% {
+    text-shadow: 0 0 8px rgba(226, 118, 42, 0.2);
+  }
+  50% {
+    text-shadow: 0 0 20px rgba(226, 118, 42, 0.5), 0 0 40px rgba(226, 118, 42, 0.2);
+  }
+}
+
+@keyframes splash-logo-anticipate {
+  to {
+    transform: scale(1.1);
+    text-shadow: 0 0 30px rgba(226, 118, 42, 0.6), 0 0 60px rgba(226, 118, 42, 0.3);
+  }
+}
+
+@keyframes splash-slide-up {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-100%);
+  }
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes sway {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(3deg);
+  }
+}
+
+@keyframes float-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes soft-pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+/* --- Custom Date Input --- */
+.date-input::-webkit-calendar-picker-indicator {
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  cursor: pointer;
+}
+
+.date-input::-webkit-date-and-time-value {
+  text-align: left;
+}
+
+.date-input::-webkit-datetime-edit {
+  font-family: var(--font-body);
+  color: var(--color-charcoal);
+}
+
+.date-input::-webkit-datetime-edit-fields-wrapper {
+  padding: 0;
+}
+
+.date-input::-webkit-datetime-edit-day-field,
+.date-input::-webkit-datetime-edit-month-field,
+.date-input::-webkit-datetime-edit-year-field {
+  padding: 2px 4px;
+  border-radius: 4px;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.date-input::-webkit-datetime-edit-day-field:focus,
+.date-input::-webkit-datetime-edit-month-field:focus,
+.date-input::-webkit-datetime-edit-year-field:focus {
+  background-color: var(--color-amber);
+  color: white;
+  outline: none;
+}
+
+.date-input::-webkit-datetime-edit-text {
+  color: var(--color-stone-400);
+  padding: 0 2px;
+}

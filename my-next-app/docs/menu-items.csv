@@ -1,0 +1,24 @@
+id,nazwa,kategoria,opis,cena_pln,poziom_ostrosci,alergeny
+1,California Roll,Rolki,Paluszek krabowy awokado i ogórek,32.00,Brak,skorupiaki soja sezam
+2,Spicy Tuna Roll,Rolki,Świeży tuńczyk z ostrym majonezem,36.00,Średni,ryby jajko soja sezam
+3,Salmon Avocado Roll,Rolki,Łosoś i awokado zawinięte w ryż i nori,34.00,Brak,ryby sezam
+4,Dragon Roll,Rolki Specjalne,Węgorz i ogórek z awokado i sosem teriyaki,55.00,Brak,ryby soja sezam
+5,Rainbow Roll,Rolki Specjalne,California roll z mixem sashimi na wierzchu,58.00,Brak,ryby skorupiaki soja sezam
+6,Philadelphia Roll,Rolki,Wędzony łosoś serek kremowy i ogórek,38.00,Brak,ryby nabiał sezam
+7,Shrimp Tempura Roll,Rolki,Krewetki w tempurze z awokado i sosem teriyaki,42.00,Brak,skorupiaki gluten jajko soja sezam
+8,Sashimi z Tuńczyka,Sashimi,Świeże plastry surowego tuńczyka,48.00,Brak,ryby
+9,Sashimi z Łososia,Sashimi,Świeże plastry surowego łososia,44.00,Brak,ryby
+10,Sashimi z Yellowtail,Sashimi,Plastry świeżej ryby yellowtail,52.00,Brak,ryby
+11,Nigiri z Łososia,Nigiri,Łosoś na porcjowanym ryżu (2 szt.),18.00,Brak,ryby
+12,Nigiri z Tuńczyka,Nigiri,Tuńczyk na porcjowanym ryżu (2 szt.),20.00,Brak,ryby
+13,Nigiri z Węgorza,Nigiri,Grillowany węgorz z sosem słodkim (2 szt.),22.00,Brak,ryby soja
+14,Zupa Miso,Zupy,Tradycyjna zupa miso z tofu i wodorostami,12.00,Brak,soja
+15,Edamame,Przystawki,Gotowane ziarna soi z solą morską,14.00,Brak,soja
+16,Gyoza,Przystawki,Smażone pierożki z wieprzowiną,26.00,Brak,gluten soja jajko
+17,Sałatka z Wodorostów,Przystawki,Sałatka z marynowanych wodorostów,18.00,Brak,sezam soja
+18,Chicken Teriyaki,Dania Główne,Grillowana pierś kurczaka z sosem teriyaki i ryżem,42.00,Brak,soja gluten
+19,Salmon Teriyaki,Dania Główne,Grillowany łosoś z sosem teriyaki i ryżem,48.00,Brak,ryby soja gluten
+20,Tempura Warzywna,Dania Główne,Warzywa sezonowe w lekkim cieście tempura,34.00,Brak,gluten jajko
+21,Zielona Herbata,Napoje,Tradycyjna japońska zielona herbata,8.00,Brak,
+22,Sake,Napoje,Japońskie wino ryżowe serwowane na ciepło lub zimno,24.00,Brak,
+23,Lody Mochi,Desery,Słodkie ciastko ryżowe z lodami w środku,16.00,Brak,nabiał gluten

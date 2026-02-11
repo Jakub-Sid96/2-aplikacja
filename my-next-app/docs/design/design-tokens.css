@@ -1,0 +1,261 @@
+/*
+ * ==========================================================================
+ * BANZAI RESTAURANT - DESIGN TOKENS
+ * ==========================================================================
+ *
+ * Structured for Tailwind CSS 4 via @theme inline.
+ * Import this file in globals.css BEFORE the @theme block,
+ * or copy the token values directly into your @theme definition.
+ *
+ * Usage in Tailwind classes:
+ *   bg-forest        -> var(--color-forest)
+ *   text-amber       -> var(--color-amber)
+ *   text-display-xl  -> font-size: var(--text-display-xl)
+ *   p-space-6        -> padding: var(--spacing-space-6)
+ *
+ * ==========================================================================
+ */
+
+/* --------------------------------------------------------------------------
+ * 1. COLOR TOKENS
+ * -------------------------------------------------------------------------- */
+
+:root {
+  /* --- Brand: Forest (Primary Dark) --- */
+  --color-forest-deep: #111E11;
+  --color-forest: #1A2B1A;
+  --color-forest-light: #243524;
+  --color-forest-muted: #2E4230;
+
+  /* --- Brand: Amber (Accent) --- */
+  --color-amber: #E2762A;
+  --color-amber-hover: #C9631D;
+  --color-amber-active: #B35618;
+  --color-amber-glow: rgba(226, 118, 42, 0.15);
+  --color-amber-subtle: rgba(226, 118, 42, 0.08);
+
+  /* --- Neutrals: Warm Light --- */
+  --color-cream: #FAF7F2;
+  --color-warm-white: #FFFDF9;
+  --color-ivory: #F0EBE3;
+  --color-ivory-dark: #E4DDD3;
+
+  /* --- Neutrals: Warm Dark --- */
+  --color-stone-300: #C4BDB4;
+  --color-stone-400: #A39E95;
+  --color-stone-500: #8A8479;
+  --color-stone-600: #6B6560;
+  --color-charcoal: #2C2926;
+  --color-ink: #1A1816;
+
+  /* --- Semantic: Text on Dark Backgrounds --- */
+  --color-on-dark: #FFFFFF;
+  --color-on-dark-secondary: rgba(255, 255, 255, 0.80);
+  --color-on-dark-tertiary: rgba(255, 255, 255, 0.50);
+  --color-on-dark-border: rgba(255, 255, 255, 0.10);
+  --color-on-dark-border-hover: rgba(255, 255, 255, 0.20);
+
+  /* --- Semantic: Text on Light Backgrounds --- */
+  --color-on-light: #2C2926;
+  --color-on-light-secondary: #6B6560;
+  --color-on-light-tertiary: #A39E95;
+  --color-on-light-border: #F0EBE3;
+
+  /* --- Semantic: Surfaces --- */
+  --color-surface-dark: var(--color-forest);
+  --color-surface-darker: var(--color-forest-deep);
+  --color-surface-light: var(--color-cream);
+  --color-surface-card: var(--color-warm-white);
+  --color-surface-overlay: rgba(17, 30, 17, 0.85);
+
+  /* --- Semantic: Interactive --- */
+  --color-cta: var(--color-amber);
+  --color-cta-hover: var(--color-amber-hover);
+  --color-cta-active: var(--color-amber-active);
+  --color-focus-ring: rgba(226, 118, 42, 0.50);
+
+  /* --- Semantic: Status (use sparingly) --- */
+  --color-success: #4A7C59;
+  --color-error: #C0392B;
+  --color-warning: var(--color-amber);
+
+  /* --------------------------------------------------------------------------
+   * 2. TYPOGRAPHY TOKENS
+   * -------------------------------------------------------------------------- */
+
+  /* --- Font Families --- */
+  --font-display: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
+
+  /* --- Font Sizes --- */
+  --text-display-xl: 4.5rem;     /* 72px */
+  --text-display-lg: 3.5rem;     /* 56px */
+  --text-display-md: 2.5rem;     /* 40px */
+  --text-heading-lg: 2rem;       /* 32px */
+  --text-heading-md: 1.5rem;     /* 24px */
+  --text-heading-sm: 1.25rem;    /* 20px */
+  --text-body-lg: 1.125rem;      /* 18px */
+  --text-body-md: 1rem;          /* 16px */
+  --text-body-sm: 0.875rem;      /* 14px */
+  --text-label: 0.75rem;         /* 12px */
+
+  /* --- Line Heights --- */
+  --leading-display-xl: 1.05;
+  --leading-display-lg: 1.10;
+  --leading-display-md: 1.15;
+  --leading-heading-lg: 1.20;
+  --leading-heading-md: 1.30;
+  --leading-heading-sm: 1.35;
+  --leading-body-lg: 1.70;
+  --leading-body-md: 1.65;
+  --leading-body-sm: 1.60;
+  --leading-label: 1.40;
+
+  /* --- Font Weights --- */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+
+  /* --- Letter Spacing --- */
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0em;
+  --tracking-wide: 0.05em;
+  --tracking-label: 0.15em;
+
+  /* --- Mobile Font Sizes (apply below 768px) --- */
+  --text-display-xl-mobile: 3rem;    /* 48px */
+  --text-display-lg-mobile: 2.5rem;  /* 40px */
+  --text-display-md-mobile: 2rem;    /* 32px */
+
+  /* --------------------------------------------------------------------------
+   * 3. SPACING TOKENS
+   * -------------------------------------------------------------------------- */
+
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-5: 1.25rem;   /* 20px */
+  --space-6: 1.5rem;    /* 24px */
+  --space-8: 2rem;      /* 32px */
+  --space-10: 2.5rem;   /* 40px */
+  --space-12: 3rem;     /* 48px */
+  --space-16: 4rem;     /* 64px */
+  --space-20: 5rem;     /* 80px */
+  --space-24: 6rem;     /* 96px */
+  --space-32: 8rem;     /* 128px */
+
+  /* --------------------------------------------------------------------------
+   * 4. LAYOUT TOKENS
+   * -------------------------------------------------------------------------- */
+
+  --content-max-width: 80rem;     /* 1280px */
+  --content-narrow: 48rem;        /* 768px */
+  --content-wide: 90rem;          /* 1440px */
+  --grid-gutter: var(--space-6);  /* 24px desktop */
+  --grid-gutter-mobile: var(--space-4); /* 16px mobile */
+  --nav-height: 5rem;             /* 80px */
+
+  /* --------------------------------------------------------------------------
+   * 5. BORDER TOKENS
+   * -------------------------------------------------------------------------- */
+
+  --radius-sm: 0.375rem;    /* 6px */
+  --radius-md: 0.5rem;      /* 8px */
+  --radius-lg: 0.75rem;     /* 12px */
+  --radius-xl: 1rem;        /* 16px */
+  --radius-full: 9999px;    /* Pill shape */
+
+  --border-light: 1px solid var(--color-on-light-border);
+  --border-dark: 1px solid var(--color-on-dark-border);
+
+  /* --------------------------------------------------------------------------
+   * 6. SHADOW TOKENS
+   * -------------------------------------------------------------------------- */
+
+  --shadow-sm: 0 1px 2px rgba(26, 24, 22, 0.05);
+  --shadow-md: 0 4px 12px rgba(26, 24, 22, 0.08);
+  --shadow-lg: 0 12px 32px rgba(26, 24, 22, 0.12);
+  --shadow-xl: 0 20px 48px rgba(26, 24, 22, 0.16);
+  --shadow-glow: 0 0 24px rgba(226, 118, 42, 0.20);
+  --shadow-glow-lg: 0 0 40px rgba(226, 118, 42, 0.30);
+
+  /* --------------------------------------------------------------------------
+   * 7. TRANSITION TOKENS
+   * -------------------------------------------------------------------------- */
+
+  --duration-fast: 150ms;
+  --duration-base: 200ms;
+  --duration-moderate: 300ms;
+  --duration-slow: 400ms;
+  --duration-reveal: 600ms;
+
+  --ease-default: ease;
+  --ease-out: ease-out;
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --transition-colors: color var(--duration-base) var(--ease-default),
+                        background-color var(--duration-base) var(--ease-default),
+                        border-color var(--duration-base) var(--ease-default);
+  --transition-transform: transform var(--duration-moderate) var(--ease-smooth);
+  --transition-opacity: opacity var(--duration-slow) var(--ease-out);
+  --transition-all: all var(--duration-base) var(--ease-default);
+}
+
+
+/* ==========================================================================
+ * TAILWIND CSS 4 THEME INTEGRATION
+ *
+ * Copy the block below into your globals.css @theme inline { } block
+ * to register these tokens as Tailwind utilities.
+ * ==========================================================================
+ */
+
+/*
+@theme inline {
+  --color-forest-deep: var(--color-forest-deep);
+  --color-forest: var(--color-forest);
+  --color-forest-light: var(--color-forest-light);
+  --color-forest-muted: var(--color-forest-muted);
+
+  --color-amber: var(--color-amber);
+  --color-amber-hover: var(--color-amber-hover);
+  --color-amber-active: var(--color-amber-active);
+  --color-amber-glow: var(--color-amber-glow);
+
+  --color-cream: var(--color-cream);
+  --color-warm-white: var(--color-warm-white);
+  --color-ivory: var(--color-ivory);
+
+  --color-stone-300: var(--color-stone-300);
+  --color-stone-400: var(--color-stone-400);
+  --color-stone-500: var(--color-stone-500);
+  --color-stone-600: var(--color-stone-600);
+  --color-charcoal: var(--color-charcoal);
+  --color-ink: var(--color-ink);
+
+  --color-on-dark: var(--color-on-dark);
+  --color-on-dark-secondary: var(--color-on-dark-secondary);
+  --color-on-dark-tertiary: var(--color-on-dark-tertiary);
+
+  --color-cta: var(--color-cta);
+  --color-cta-hover: var(--color-cta-hover);
+
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+}
+*/
+
+
+/* ==========================================================================
+ * BREAKPOINT REFERENCE (Tailwind defaults, documented here for specs)
+ * ==========================================================================
+ *
+ * sm:   640px    - Large phones, landscape
+ * md:   768px    - Tablets
+ * lg:   1024px   - Small desktops, landscape tablets
+ * xl:   1280px   - Standard desktops
+ * 2xl:  1536px   - Wide screens
+ *
+ * ========================================================================== */
